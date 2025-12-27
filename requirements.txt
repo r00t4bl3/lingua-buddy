@@ -1,0 +1,9 @@
+Flask
+numpy
+sounddevice
+vosk
+openwakeword==0.6.0
+pyttsx3
+pytest
+requests
+tqdm

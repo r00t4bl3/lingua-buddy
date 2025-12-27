@@ -1,0 +1,11 @@
+{
+    "repeat_after_me": [
+        {"prompt": "Say: Hello", "expected": "hello"},
+        {"prompt": "Say: Thank you", "expected": "thank you"},
+        {"prompt": "Say: I like apples", "expected": "i like apples"}
+    ],
+    "guided_dialogue": [
+        {"prompt": "What is your name?", "expected": "my name is"},
+        {"prompt": "How are you today?", "expected": "i am"}
+    ]
+}

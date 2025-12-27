@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Progress Summary</title>
+</head>
+<body>
+    <h1>Progress Summary</h1>
+    <p>Total sessions: {{ total_sessions }}</p>
+    <p>Total minutes: {{ total_minutes }}</p>
+    <p>Common challenges:</p>
+    <ul>
+        {% for challenge in challenges %}
+            <li>{{ challenge }}</li>
+        {% endfor %}
+    </ul>
+    <a href="/">Back</a>
+</body>
+</html>
